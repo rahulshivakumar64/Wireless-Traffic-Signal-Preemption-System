@@ -4,8 +4,9 @@
 
 ​Live 3D Simulation: https://3d-traffic-simulation.netlify.app
 
-​#Overview
-​Emergency vehicles often lose critical minutes waiting at congested urban intersections. This system automates signal preemption without relying on cellular networks or cloud servers, reducing response times and preventing cross-traffic collisions through a deterministic 8-step handshake and safe clearance cycle.
+​#Overview:  
+​
+:|Emergency vehicles often lose critical minutes waiting at congested urban intersections. This system automates signal preemption without relying on cellular networks or cloud servers, reducing response times and preventing cross-traffic collisions through a deterministic 8-step handshake and safe clearance cycle.
 ​
 #System Architecture
 ​
