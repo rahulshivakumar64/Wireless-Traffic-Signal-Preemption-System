@@ -5,8 +5,7 @@
 ​Live 3D Simulation: https://3d-traffic-simulation.netlify.app
 
 ​#Overview
-​
-Emergency vehicles often lose critical minutes waiting at congested urban intersections. This system automates signal preemption without relying on cellular networks or cloud servers, reducing response times and preventing cross-traffic collisions through a deterministic 8-step handshake and safe clearance cycle.
+​Emergency vehicles often lose critical minutes waiting at congested urban intersections. This system automates signal preemption without relying on cellular networks or cloud servers, reducing response times and preventing cross-traffic collisions through a deterministic 8-step handshake and safe clearance cycle.
 ​
 #System Architecture
 ​
@@ -41,12 +40,20 @@ Emergency vehicles often lose critical minutes waiting at congested urban inters
 ​GPS Module (NEO-6M or equivalent for ambulance positioning)
 ​Priority Toggle Switch & Status Indicator LEDs / Buzzer
 ​5V / 3.3V Regulated Power Supplies
-​3D Simulation Testing Instructions
-​1. Open the interactive 3D simulation at https://3d-traffic-simulation.netlify.app
-​2. Observe normal multi-lane traffic signal cycling at junction JN-04.
-​3. Trigger the emergency ambulance (AMB-07) approach scenario.
-​4. Verify the wireless link status (ESP-NOW Channel 1), automatic amber-to-red clearance on cross-traffic, and green corridor activation.
-​5. Confirm normal signal timing resumes after AMB-07 clears the intersection.
+​
+
+#3D Simulation Testing Instructions
+​
+1. Open the interactive 3D simulation at https://3d-traffic-simulation.netlify.app
+​
+2. Observe normal multi-lane traffic signal cycling at junction JN-04.
+​
+3. Trigger the emergency ambulance (AMB-07) approach scenario.
+​
+4. Verify the wireless link status (ESP-NOW Channel 1), automatic amber-to-red clearance on cross-traffic, and green corridor activation.
+​
+5. Confirm normal signal timing resumes after AMB-07 clears the intersection.
 ​Circuit Schematic & Image Placement
-​Place your generated ESP32 / ESP-NOW / LoRa circuit schematic image in your repository at:
+​
+Place your generated ESP32 / ESP-NOW / LoRa circuit schematic image in your repository at:
 <img width="1376" height="768" alt="circuit-schematic" src="https://github.com/user-attachments/assets/79033a25-8164-4b35-a854-949cf79d0943" />
