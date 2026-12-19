@@ -58,3 +58,6 @@
 ​
 Place your generated ESP32 / ESP-NOW / LoRa circuit schematic image in your repository at:
 <img width="1376" height="768" alt="circuit-schematic" src="https://github.com/user-attachments/assets/79033a25-8164-4b35-a854-949cf79d0943" />
+
+For a step-by-step breakdown of how the signal controller and relay modules interact, please see the full project repository
+link : 
